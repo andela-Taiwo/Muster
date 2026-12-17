@@ -11,8 +11,8 @@ wall or it does not, two rooms either overlap or they share a wall. Floating-poi
 gets these cases wrong in ways that depend on the order of operations, and a plan that passes
 on one machine can fail on another.
 
-Building codes state their rules in copyrighted documents, vary by country, and change. A
-project that copies them inherits those problems and implies a certification it cannot give.
+Building codes vary by country and change over time. A project tied to one of them inherits
+those problems and implies a certification it cannot give.
 
 ## Decision
 
@@ -21,7 +21,7 @@ project that copies them inherits those problems and implies a certification it 
   used only for reported distances and times, never for a yes-or-no decision.
 - The rule set is our own, written as data in the repository, with the reason for every
   number. It covers the kinds of rules fire engineers use (travel distance, exit count and
-  width, dead ends, exit separation, compartments), not any code's text.
+  width, dead ends, exit separation, compartments), not any particular building code.
 - Muster never claims a real building complies with a real code.
 
 ## Consequences
