@@ -32,7 +32,7 @@ compartment or one exit is lost, and how long does it take.
   imports the code that produced it.
 - **Planted bugs.** Deliberately broken engines the checks must catch, kept as tests.
 - **Our own rule set.** The rules are written here, as data, with the reason for every number.
-  No building code's text is copied, and Muster does not certify any real building.
+  Muster does not certify any real building.
 
 ## What success looks like
 
@@ -105,7 +105,7 @@ docs/adr/     # architecture decision records
 
 ## Out of scope
 
-Certifying real buildings, reading proprietary CAD or BIM formats, smoke and fire-spread
+Certifying real buildings, importing drawings from other tools, smoke and fire-spread
 modelling, and 3D viewers.
 
 ## Licence

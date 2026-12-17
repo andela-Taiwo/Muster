@@ -11,8 +11,8 @@ wall or it does not, two rooms either overlap or they share a wall. Floating-poi
 gets these cases wrong in ways that depend on the order of operations, and a plan that passes
 on one machine can fail on another.
 
-Building codes vary by country and change over time. A project tied to one of them inherits
-those problems and implies a certification it cannot give.
+A rule whose limit has no stated reason cannot be reviewed, and a limit that is not data
+cannot be tested at its boundary or changed without touching the engine.
 
 ## Decision
 
@@ -20,13 +20,12 @@ those problems and implies a certification it cannot give.
   (orientation, intersection, containment, overlap) is computed exactly. Floating point is
   used only for reported distances and times, never for a yes-or-no decision.
 - The rule set is our own, written as data in the repository, with the reason for every
-  number. It covers the kinds of rules fire engineers use (travel distance, exit count and
-  width, dead ends, exit separation, compartments), not any particular building code.
-- Muster never claims a real building complies with a real code.
+  number. It covers travel distance, exit count and width, dead ends, exit separation and
+  compartments.
+- Muster never claims a real building is safe or approved.
 
 ## Consequences
 
 - Boundary cases are decided the same way everywhere, and can be tested exactly.
 - Exact arithmetic is slower; large plans in session 7 must show it stays within budget.
-- Anyone using Muster for a real building must map their own code's rules onto the rule
-  format; the format is designed to make that possible.
+- New rules, or different limits, are added as data without changing the engine.

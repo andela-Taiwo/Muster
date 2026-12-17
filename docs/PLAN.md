@@ -59,5 +59,5 @@ never "correct".
 
 ## Out of scope
 
-Certifying real buildings, reading proprietary CAD or BIM formats, smoke and fire spread
+Certifying real buildings, importing drawings from other tools, smoke and fire spread
 modelling, and a web application. The hours go to the references and the checker.
